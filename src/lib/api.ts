@@ -1,6 +1,7 @@
 import { Character } from '../type/type'
 
-const BASE = 'https://rickandmortyapi.com/api'
+const BASE = process.env.NEXT_PUBLIC_API_BASE_URL!
+
 
 export async function fetchCharacters50(): Promise<Character[]> {
   const ids = Array.from({ length: 50 }, (_, i) => i + 1)
